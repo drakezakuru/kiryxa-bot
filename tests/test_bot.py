@@ -510,7 +510,7 @@ class TestTopicGuardBotFlow(unittest.TestCase):
         self.bot.config.private_chat_id = chat_id
         keys_topic_id = 3
         # Register chat & topic
-        self.store.ensure_chat(chat_id, title="Ключики от ваших сердец")
+        self.store.ensure_chat(chat_id, title="Demo Chat")
         self.store.upsert_topic(chat_id, keys_topic_id, topic_name="Abuse and Keys", mode="smart")
 
         self.api.copied_messages.clear()
@@ -523,7 +523,7 @@ class TestTopicGuardBotFlow(unittest.TestCase):
             "message": {
                 "message_id": 901,
                 "is_topic_message": False,
-                "chat": {"id": chat_id, "type": "supergroup", "title": "Ключики от ваших сердец"},
+                "chat": {"id": chat_id, "type": "supergroup", "title": "Demo Chat"},
                 "from": {"id": 1234, "is_bot": False, "first_name": "Dropper"},
                 "text": "Ловите рабочий ключ: sk-proj-1234567890abcdef1234567890",
             }

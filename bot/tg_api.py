@@ -642,7 +642,7 @@ class MockTelegramAPI:
         self._next_msg_id = 5000
 
     def get_me(self) -> Dict[str, Any]:
-        return {"id": 8982824390, "is_bot": True, "username": "DemoBot", "first_name": "Demo"}
+        return {"id": 123456789, "is_bot": True, "username": "DemoBot", "first_name": "Demo"}
 
     def send_message(
         self,

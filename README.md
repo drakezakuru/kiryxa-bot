@@ -140,3 +140,7 @@ polling не стоит, порядок ответов сохраняется. �
 
 См. [LICENSE](LICENSE) — MIT + условие добросовестного использования
 (без обмана людей и без абуза сервисов).
+
+---
+
+🔥 Telegram: [@antivibedrake](https://t.me/antivibedrake) · [@zakurulife](https://t.me/zakurulife)
